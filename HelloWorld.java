@@ -1,7 +1,7 @@
 public class HelloWorld {
     public static void main(String[] args)
     {
-        System.out.println("Hello! Janamjay");
+        System.out.println("Hello! Janamjay Singh");
         int myFirstVariable;
         myFirstVariable = 5;
 
@@ -13,3 +13,4 @@ public class HelloWorld {
         System.out.println(textToPrint);
     }
 }
+
